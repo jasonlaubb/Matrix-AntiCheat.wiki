@@ -4,6 +4,7 @@ Run `/detection <detectionName> true/false` to enable or disable the anticheat.
 Also you can use `/detectionlist` to get a list of detection (with on/off state).
 
 <img width="80%" alt="detction command showcase" src="https://github.com/user-attachments/assets/4a20f0ee-ac47-4b82-aa35-5eb429d60224" />
+
 # Using UI Tool
 1. Run `/give @s matrix:ui_tool` to get the ui item.
 2. Right-click to open the ui
