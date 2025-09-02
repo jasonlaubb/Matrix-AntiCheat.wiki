@@ -10,10 +10,9 @@ Not suggested to use this method.
 2. Use `/setboolean`, `/setnumber`, /setstring` to modify the value.
 
 # Using ui tool
-1. Run `/give @s matrix:ui_tool`.
-2. Right-click the open the ui.
-3. Select `Change configuration`.
-4. Select the data type you want to view/change.
-5. Select the data you want to modify.
-6. Click `Modify value`.
-7. Input the new value you want to change.
+1. Run `/ui`.
+2. Select `Change configuration`.
+3. Select the data type you want to view/change.
+4. Select the data you want to modify.
+5. Click `Modify value`.
+6. Input the new value you want to change.
