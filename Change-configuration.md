@@ -9,7 +9,7 @@ Not suggested to use this method.
 1. Identify the data type you want to change.
 2. Use `/setboolean`, `/setnumber`, /setstring` to modify the value.
 
-# Using ui tool
+# Using Admin GUI
 1. Run `/ui`.
 2. Select `Change configuration`.
 3. Select the data type you want to view/change.
