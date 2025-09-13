@@ -16,8 +16,9 @@ Go to [our website](https://jasonlaubb.github.io/Matrix-AntiCheat/) and click th
 # Bedrock Dedicated Server (BDS)
 1. Rename the anticheat file from .mcaddon/.mcpack to .zip file
 2. Unzip the file
-3. Put bp and rp to the server's file (If there is only 1 folder, but it in BP)
-4. Enable Beta API for your server's world (If you don't know how, search it online)
+3. Create a new folder in behavior packs folder
+4. Copy all the files to the folder you have created
+5. Enable Beta API for your server's world (If you don't know how, search it online)
 
 # Aternos or other server host
 1. Upload the pack to the server (View the tutorial of the server host)
